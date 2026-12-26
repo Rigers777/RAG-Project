@@ -1,0 +1,11 @@
+.DS_Store
+.deepeval/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+rag_env/
+eval_env/
+chroma_db/
+data/*.pdf
